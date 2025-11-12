@@ -1,0 +1,24 @@
+PUT
+http://localhost:87/api/movimiento/modificar/1
+
+{
+    "idArticulo": 2,
+    "tipoMovimiento": "nose",
+    "cantidad": 5,
+    "estado": 1
+}
+
+POST
+http://localhost:86/api/articulo/agregar
+
+{
+    "nombre": "nose",
+    "precio": 5
+}
+
+POST
+http://localhost:85/api/seguridad/login
+{
+    "nombre":"dan",
+    "clave":"1234"
+}
